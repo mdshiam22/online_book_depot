@@ -187,6 +187,7 @@ nav ul li a:hover {
   padding: 15px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
+  
 
 }
 
@@ -229,6 +230,19 @@ nav ul li a:hover {
   cursor: pointer;
   font-size: 0.9rem;
   transition: background-color 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: center;
+ 
+  
+
+}
+
+
+
+.add-to-cart-button {
+  justify-self: center; /* This centers the button horizontally */
 }
 
 .add-cart:hover {
